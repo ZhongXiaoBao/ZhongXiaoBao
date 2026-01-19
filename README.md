@@ -1,25 +1,26 @@
 ## Hi there 👋
+
 ----
-## 我的优势
-- 掌握的编程语言：
-  - C# | Lua | Python(读改) | JavaScript(读改)；
-- 主要的开发软件：
-  - Unity | UE4(美术) | 3dsMax | Blender | Figma | PS | PR | AU...；
-- Unity主要使用的功能：
-  - UGUI | Json | AssetBundle | WebGL | Animation | ScriptableObject |Timeline | Custom Package | Editor Tool | ShaderGraph；
-- 主要使用的SDK：
-  - DOTween | MRTK2.8 | MRTK3.0 | XRIT | Fish-Net | VRTK...；
-- 开发过的VR/AR设备：
-  - HTC VIVE | HoloLens2 | Pico | Rokid | Meta QuestPro。
-- 版本控制：
-  - SVN（部署及使用） | Git(使用)；
+
+- **从业背景：**
+  - 8年Unity前端开发经验，1年项目管理经验，涉及医疗、教育、军工、航空、航天、虚拟仿真、数字孪生等领域。
+
+- **专业技能：**
+  - 掌握 C# / Lua / Python / JavaScripts 等语言;
+  - 掌握 Unity 相关的 UGUI / AB包 / Json / WebGL / CustomPackage / EditorTools 开发；
+  - 掌握 UE / 3dsMax / Blender / Figma / PS / PR 等软件，能处理音视频、模型、UI等资源；
+  - 掌握 Git / SVN 版本管理工具：；
+  - 熟练开发 HTC VIVE / HoloLens2 / Pico / Rokid / Meta QuestPro 等 VR/AR 设备内容。
+ 
 ----
+
 ## 教育背景
 2013.09-2016.06 绵阳职业技术学院 材料工程技术
 
 ----
+
 ## 工作经验
-### 2021.08-2025.06 北京弘宇飞拓科技有限公司成都分公司 Unity客户端组长
+### 2021.08-2025.06 北京弘宇飞拓科技有限公司成都分公司 Unity客户端工程师
 - 管理3-6人Unity小组，负责相关的工作安排、技术攻坚，解决组内及跨部门的沟通；
 - 独立开发多款PC、HoloLoens2、HTC VIVE、Meta Quest、Pico、Rokid等常见XR设备的虚拟仿真应用；
 - 建立Unity开发库，部署项目版本控制库，开发Unity Editor扩展工具；
